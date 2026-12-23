@@ -58,7 +58,3 @@ Dokumen pendukung proyek tersedia pada bagian repository berikut:
 ### 8. Penutup
 Proyek ini merupakan penerapan konsep pemasaran untuk mengidentifikasi permasalahan, memahami kebutuhan pasar, dan merancang peluang layanan digital. Seluruh hasil analisis dan simulasi digunakan sebagai dasar pertimbangan dalam mengevaluasi konsep Layanan A sebelum pengembangan lebih lanjut.
 
----
-
-**Disusun oleh:** [Nama lengkap]  
-**Institut Teknologi Del — Program Studi Manajemen Rekayasa**
